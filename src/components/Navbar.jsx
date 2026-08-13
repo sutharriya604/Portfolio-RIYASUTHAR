@@ -11,6 +11,7 @@ const NAV_ITEMS = [
   { to: "/experience", label: "Experience" },
   { to: "/projects", label: "Projects" },
   { to: "/contact", label: "Contact" },
+  
 ];
 
 /**
@@ -52,6 +53,14 @@ export default function Navbar() {
               {item.label}
             </NavLink>
           ))}
+          <a
+  href="/resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="nav__resume"
+>
+  Résumé
+</a>
         </nav>
 
         <button
@@ -84,6 +93,15 @@ export default function Navbar() {
                 {item.label}
               </NavLink>
             ))}
+              <a
+    href="/resume.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    onClick={() => setOpen(false)}
+    className="nav__mobile-link"
+  >
+    Résumé
+  </a>
           </motion.nav>
         )}
       </AnimatePresence>

@@ -82,7 +82,25 @@
 }
 .nav__mobile-link--active {
   color: var(--gold);
+}.nav__resume {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  padding: 9px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 5px;
+  color: inherit;
+  font-size: 13px;
+  text-decoration: none;
+  transition: all 0.25s ease;
 }
+
+.nav__resume:hover {
+  border-color: rgba(214, 168, 79, 0.55);
+  color: #d6a84f;
+}
+
 
 @media (max-width: 860px) {
   .nav__links {
