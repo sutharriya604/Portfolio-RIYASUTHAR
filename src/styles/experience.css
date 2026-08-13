@@ -1,0 +1,73 @@
+.exp-list {
+  max-width: 1120px;
+  margin: 4rem auto 0;
+  padding: 0 1.5rem 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.exp {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 1.6rem;
+}
+.exp__rail {
+  position: relative;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 auto;
+}
+.exp__rail-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--gold);
+  transform-origin: top;
+}
+.exp__content {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-left: 2px solid var(--gold);
+  border-radius: 8px;
+  padding: 2rem 2.2rem;
+}
+.exp__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+}
+.exp__company {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.5rem;
+  color: #fff;
+  margin: 0;
+  font-weight: 500;
+}
+.exp__role {
+  color: var(--muted);
+  margin: 0.25rem 0 0;
+  font-size: 0.92rem;
+}
+.exp__duration {
+  color: var(--gold);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  border: 1px solid rgba(201, 169, 110, 0.35);
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.exp__desc {
+  color: var(--muted);
+  line-height: 1.75;
+  margin: 0 0 1.2rem;
+}
+.exp__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

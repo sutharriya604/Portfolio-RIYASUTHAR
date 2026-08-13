@@ -1,0 +1,28 @@
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 4rem;
+  margin: 4rem auto 0;
+  max-width: 1120px;
+  padding: 0 1.5rem 6rem;
+}
+@media (max-width: 860px) {
+  .about__grid { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+.about__text p {
+  color: var(--muted);
+  line-height: 1.85;
+  font-size: 1.02rem;
+  margin: 0 0 1.2rem;
+}
+.about__text strong {
+  color: var(--ivory);
+  font-weight: 500;
+}
+.about__timeline-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.3rem;
+  color: #fff;
+  margin: 0 0 1.6rem;
+  font-weight: 500;
+}
