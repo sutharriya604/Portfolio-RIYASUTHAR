@@ -1,65 +1,189 @@
-.contact__grid {
-  max-width: 1120px;
-  margin: 4rem auto 6rem;
-  padding: 0 1.5rem;
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 3rem;
-}
-@media (max-width: 860px) {
-  .contact__grid { grid-template-columns: 1fr; }
-}
-.contact__form {
-  display: flex;
-  flex-direction: column;
-  gap: 1.3rem;
-}
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  font-size: 0.82rem;
-  color: var(--muted);
-  letter-spacing: 0.03em;
-}
-.field input,
-.field textarea {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 6px;
-  padding: 0.85rem 1rem;
-  color: var(--ivory);
-  font-family: inherit;
-  font-size: 0.95rem;
-  resize: vertical;
-  transition: border-color 0.3s ease, background 0.3s ease;
-}
-.field input:focus,
-.field textarea:focus {
-  outline: none;
-  border-color: var(--gold);
-  background: rgba(201, 169, 110, 0.04);
-}
-.contact__card {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(201, 169, 110, 0.2);
-  border-radius: 10px;
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1.1rem;
-}
-.contact__card-label {
-  color: var(--gold);
-  font-size: 0.78rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin: 0 0 0.3rem;
-}
-.contact__row {
-  color: var(--muted);
-  font-size: 0.9rem;
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-page {
+  width: min(1180px, 92%);
+  min-height: calc(100vh - 80px);
+  margin: 0 auto;
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+}
+
+.contact__content {
+  width: 100%;
+  padding: 100px 0 120px;
+}
+
+.contact__eyebrow {
+  display: block;
+  margin-bottom: 25px;
+  color: #d6a84f;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.contact__title {
+  max-width: 850px;
+  margin: 0;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(48px, 7vw, 86px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+.contact__title span {
+  display: block;
+  margin-top: 8px;
+  color: #737b88;
+}
+
+/* =========================
+   INTRO
+========================= */
+
+.contact__intro {
+  max-width: 580px;
+  margin: 35px 0 0;
+  color: #929dad;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================
+   EMAIL
+========================= */
+
+.contact__email {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 42px;
+  color: #ffffff;
+  font-size: 21px;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.contact__email svg {
+  color: #d6a84f;
+  transition: transform 0.25s ease;
+}
+
+.contact__email:hover {
+  color: #d6a84f;
+}
+
+.contact__email:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.contact__links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 38px;
+}
+
+.contact__link,
+.contact__location {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #9ca5b3;
+  font-size: 14px;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.contact__link svg,
+.contact__location svg {
+  color: #d6a84f;
+}
+
+.contact__link:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   AVAILABILITY
+========================= */
+
+.contact__availability {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 65px;
+  color: #717b8b;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.contact__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d6a84f;
+  box-shadow: 0 0 12px rgba(214, 168, 79, 0.55);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+  .contact-page {
+    width: 88%;
+  }
+
+  .contact__content {
+    padding: 70px 0 90px;
+  }
+
+  .contact__title {
+    font-size: clamp(42px, 12vw, 65px);
+  }
+
+  .contact__email {
+    font-size: 17px;
+    word-break: break-word;
+  }
+
+  .contact__links {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact__eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .contact__intro {
+    font-size: 14px;
+  }
+
+  .contact__links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact__availability {
+    margin-top: 45px;
+  }
 }
